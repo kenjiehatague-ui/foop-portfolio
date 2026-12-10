@@ -1,6 +1,6 @@
-# [Your Full Name]: FOOP Portfolio
+# [Kenjie Glorio Hatague]: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+Some Linux user who wants the school to move away from Windows (I use Debian btw)
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **Kenjie Glorio Hatague**. I am currently in the pre-CS pathway at the Ateneo de Davao University. I am very eager to learn about computer systems and the impact that technology will have in the modern world as it further develops. I am still discerning whether I want to major in Cybersecurity or Computer Science but either way, I definitely see myself in the tech industry moving forward.
 
 ---
 
@@ -38,55 +38,50 @@ Hi! I'm **[your first name]**. In two or three sentences, tell the reader who yo
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was a jarring task only nerds really did. I wasn't really planning on going Pre-CS because I wanted to do something in the field of Finance or Economics, but I found myself here after a long period of discernment.
+Now, programming for me is a way to automate tasks and solve problems by talking to your machine in a language that it understands.
 
 ### The program I'm proudest of
-...
+Is my performance task project titled "Tindahan"
 
 ### The program that almost made me give up
-...
+Is the Condo Unit Numbers activity in Topic 2 because formatting the entire thing really shook my brain.
 
 ---
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
-
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What I learned:** I learned the basic syntax of Java, including how to write the boilerplate and what the main method is.
+- **What was hard, and what helped:** The hardest activity for me was Samal Day Trip Budget because of that one line that says "Print a String in a space 14 characters wide". A quick search on Google definitely helped me figure that out.
+- **My best program here:** https://hurtado25.addu.edu.ph/mod/vpl/view.php?id=22724 (01-Java-Basics)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I learned the importance of a switch statement in developing the logic of a program. I already knew how to make loops and if-then statements because of my experience in Python, but learning about switch statements definitely helped me get a better grasp of programming in general.
+- **What was hard, and what helped:** As I've previously said, the Condo Unit Numbers activity was the hardest because it just kept printing the wrong numbers when I tried to run it. What helped was an hour of looking at the screen and trying to write the program in Python so that I could understand it better.
+- **My best program here:** https://hurtado25.addu.edu.ph/mod/vpl/view.php?id=23080 (02-Control-Sztructures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** I learned how to clean up and simplify my code in the main method by using methods.
+- **What was hard, and what helped:** There wasn't really any hard activites in this topic because by this time, I already had a grasp of the language thanks to our teacher bombarding us with VPL activities in the previous topic.
+- **My best program here:** https://hurtado25.addu.edu.ph/mod/assign/view.php?id=23236 (03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:** I learned how to make an object in Java, which will definitely help me further in the future since I plan to eventually learn Object-Oriented Programming in JavaScript to make personal projects in Node.js
+- **What was hard, and what helped:** There is only one activity here, which is the School Coop Item activity. I had trouble with the syntax for how to make the methods in the other class because I had no idea when to use static, but asking Google AI Overview about it helped.
+- **My best program here:** https://hurtado25.addu.edu.ph/mod/vpl/view.php?id=23256 (04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned:** I learned how to link multiple classes without using redundant code and repeatedly copying and pasting things.
+- **What was hard, and what helped:** The School Coop Item activity in this tile was hard for me because it was rather tricky figuring out when to use super and when not to use it. geeksforgeeks.org helped me figure this out.
+- **My best program here:** https://hurtado25.addu.edu.ph/mod/vpl/view.php?id=23256 (05-Inheritance)
 
 ---
 
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+Pre-CS definitely helped me decide to go for a Computer Studies course in college. Conversations with my teacher here helped me consider my options for college, which helped me narrow it down to two options: Computer Science and Cybersecurity. I am leaning more towards Computer Science, but I hope my experience in the next term will help me decide for sure.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+Is to play the game on Steam called The Farmer Was Replaced. It is a really fun game about farming crops with a drone that only moves if you code its functions in python. It's not very pricy but if you really can't afford it, just pirate it through steamunlocked.org
